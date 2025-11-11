@@ -1,0 +1,154 @@
+/* ---------------- NEWSLETTER SECTION ---------------- */
+.newsletter {
+  width: 90%;
+  max-width: 900px;
+  margin: 100px auto;
+  padding: 70px 40px;
+  background: linear-gradient(145deg, #ffffff, #f9f9f9); /* soft white gradient */
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 25px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 138, 76, 0.3); /* soft orange border */
+}
+
+/* ---------------- TEXT STYLES ---------------- */
+.newsletter h1 {
+  color: #ff914d; /* light orange */
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.newsletter p {
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+/* ---------------- INPUT CONTAINER ---------------- */
+.newsletter-input {
+  width: 100%;
+  max-width: 650px;
+  height: 70px;
+  background: #0d0d0d; /* black */
+  border: 1px solid rgba(255, 145, 77, 0.4);
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 16px rgba(255, 145, 77, 0.15);
+}
+
+.newsletter-input:hover {
+  border-color: rgba(255, 145, 77, 0.6);
+  box-shadow: 0 0 15px rgba(255, 145, 77, 0.3);
+}
+
+/* ---------------- INPUT FIELD ---------------- */
+.newsletter-input input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 25px;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  background: transparent;
+}
+
+.newsletter-input input::placeholder {
+  color: #bbb;
+}
+
+/* ---------------- BUTTON ---------------- */
+.newsletter-input button {
+  background: #ff914d; /* light orange */
+  color: #fff;
+  border: none;
+  outline: none;
+  padding: 0 40px;
+  height: 100%;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsletter-input button:hover {
+  background: #ffb47d; /* softer orange on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 145, 77, 0.4);
+}
+
+/* ---------------- RESPONSIVENESS ---------------- */
+@media (max-width: 900px) {
+  .newsletter {
+    padding: 50px 30px;
+    gap: 20px;
+  }
+
+  .newsletter h1 {
+    font-size: 2rem;
+  }
+
+  .newsletter p {
+    font-size: 1rem;
+  }
+
+  .newsletter-input {
+    height: 60px;
+    max-width: 550px;
+  }
+
+  .newsletter-input button {
+    padding: 0 30px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .newsletter {
+    padding: 40px 20px;
+  }
+
+  .newsletter h1 {
+    font-size: 1.6rem;
+  }
+
+  .newsletter p {
+    font-size: 0.95rem;
+  }
+
+  .newsletter-input {
+    flex-direction: column;
+    height: auto;
+    border-radius: 16px;
+    padding: 10px;
+  }
+
+  .newsletter-input input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 1rem;
+    background: #0d0d0d;
+  }
+
+  .newsletter-input button {
+    width: 100%;
+    margin-top: 10px;
+    height: 50px;
+    border-radius: 12px;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,106 @@
+.descriptionbox {
+  width: 90%;
+  max-width: 1000px;
+  margin: 60px auto;
+  font-family: "Poppins", sans-serif;
+  color: #0d0d0d; /* Black text */
+  background: #ffffff; /* White background */
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(255, 145, 77, 0.15); /* Light orange shadow */
+  padding: 40px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 145, 77, 0.3); /* Light orange border */
+}
+
+/* Top navigation bar */
+.descriptionbox-navigator {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 25px;
+  border-bottom: 2px solid rgba(255, 145, 77, 0.2); /* Light orange line */
+  padding-bottom: 12px;
+  margin-bottom: 25px;
+}
+
+/* Tabs */
+.descriptionbox-nav-box {
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  position: relative;
+  padding: 8px 0;
+  transition: all 0.3s ease;
+  color: #0d0d0d; /* Black text */
+}
+
+/* Active Tab */
+.descriptionbox-nav-box:first-child {
+  color: #ff914d; /* Light orange active tab */
+  border-bottom: 3px solid #ff914d;
+}
+
+/* Inactive Tab */
+.descriptionbox-nav-box.fade {
+  color: #777; /* Dark gray for inactive tab */
+}
+
+/* Hover effect */
+.descriptionbox-nav-box:hover {
+  color: #ffb366; /* Slightly brighter orange */
+  transform: translateY(-2px);
+}
+
+/* Description text */
+.descriptionbox-description {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #0d0d0d; /* Black text */
+  text-align: justify;
+}
+
+.descriptionbox-description p {
+  margin-bottom: 14px;
+}
+
+/* Subtle hover glow */
+.descriptionbox:hover {
+  box-shadow: 0 8px 35px rgba(255, 145, 77, 0.25);
+}
+
+/* 🌐 Responsive Design */
+@media (max-width: 768px) {
+  .descriptionbox {
+    width: 95%;
+    padding: 25px;
+  }
+
+  .descriptionbox-navigator {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .descriptionbox-nav-box {
+    font-size: 0.95rem;
+  }
+
+  .descriptionbox-description {
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 480px) {
+  .descriptionbox {
+    padding: 18px;
+  }
+
+  .descriptionbox-nav-box {
+    font-size: 0.85rem;
+  }
+
+  .descriptionbox-description {
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+}

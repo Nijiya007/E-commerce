@@ -1,0 +1,147 @@
+/* ---------------- OFFERS SECTION ---------------- */
+.offers {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 120px;
+  background: linear-gradient(135deg, #fff7f3 0%, #ffe7d6 100%); /* soft light orange-white gradient */
+  border-radius: 20px;
+  margin: 100px auto;
+  box-sizing: border-box;
+  gap: 60px;
+  overflow: hidden;
+  color: #0d0d0d; /* black text */
+  box-shadow: 0 8px 30px rgba(255, 145, 77, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* ---------------- LEFT SIDE CONTENT ---------------- */
+.offers-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  text-align: left;
+}
+
+.offers-left h1 {
+  font-size: 54px;
+  font-weight: 700;
+  color: #ff914d; /* light orange */
+  margin: 0;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.offers-left p {
+  color: #333; /* neutral dark gray */
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+/* ---------------- BUTTON STYLE ---------------- */
+.offers-left button {
+  width: 180px;
+  height: 55px;
+  border: 2px solid #ff914d;
+  border-radius: 50px;
+  background: #ff914d;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(255, 145, 77, 0.25);
+}
+
+.offers-left button:hover {
+  background: #ffffff;
+  color: #ff914d;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(255, 145, 77, 0.35);
+}
+
+/* ---------------- RIGHT SIDE IMAGE ---------------- */
+.offers-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.offers-right img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+  filter: drop-shadow(0 8px 20px rgba(255, 145, 77, 0.25));
+}
+
+.offers-right img:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------- RESPONSIVE DESIGN ---------------- */
+@media (max-width: 1200px) {
+  .offers {
+    padding: 80px 80px;
+    gap: 40px;
+  }
+
+  .offers-left h1 {
+    font-size: 44px;
+  }
+
+  .offers-left p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 900px) {
+  .offers {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 40px;
+  }
+
+  .offers-left {
+    align-items: center;
+  }
+
+  .offers-left h1 {
+    font-size: 38px;
+  }
+
+  .offers-left button {
+    width: 160px;
+    height: 50px;
+  }
+
+  .offers-right img {
+    width: 320px;
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .offers {
+    padding: 50px 20px;
+  }
+
+  .offers-left h1 {
+    font-size: 30px;
+  }
+
+  .offers-left p {
+    font-size: 15px;
+  }
+
+  .offers-right img {
+    width: 260px;
+  }
+}

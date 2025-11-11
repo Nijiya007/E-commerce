@@ -1,0 +1,237 @@
+/* === PRODUCT DISPLAY LAYOUT === */
+.productdisplay {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 60px;
+  padding: 60px 5%;
+  background: #ffffff; /* White background */
+  font-family: "Poppins", sans-serif;
+  color: #0d0d0d; /* Black text */
+}
+
+/* === LEFT SECTION === */
+.productdisplay-left {
+  display: flex;
+  gap: 25px;
+  flex: 1;
+  min-width: 360px;
+  justify-content: center;
+}
+
+.productdisplay-img-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.productdisplay-img-list img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  border: 1.5px solid rgba(255, 145, 77, 0.3); /* Light orange border */
+  background: #fff;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(255, 145, 77, 0.15);
+}
+
+.productdisplay-img-list img:hover {
+  border-color: #ff914d;
+  transform: scale(1.05);
+  box-shadow: 0 3px 12px rgba(255, 145, 77, 0.25);
+}
+
+.productdisplay-main-img {
+  width: 430px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(255, 145, 77, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.productdisplay-main-img:hover {
+  transform: scale(1.02);
+}
+
+/* === RIGHT SECTION === */
+.productdisplay-right {
+  flex: 1;
+  min-width: 360px;
+  background: #ffffff; /* White card */
+  border-radius: 20px;
+  padding: 40px;
+  border: 1px solid rgba(255, 145, 77, 0.2);
+  box-shadow: 0 8px 28px rgba(255, 145, 77, 0.15);
+}
+
+/* === TITLE === */
+.productdisplay-right h1 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #ff914d; /* Light orange */
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+/* === STAR RATING === */
+.productdisplay-right-star {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.productdisplay-right-star img {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(0.85) sepia(0.5) saturate(5) hue-rotate(20deg);
+}
+
+.productdisplay-right-star p {
+  margin-left: 8px;
+  color: #555; /* dark gray for readability */
+  font-size: 0.95rem;
+}
+
+/* === PRICES === */
+.productdisplay-right-prices {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.old-price {
+  color: #888;
+  text-decoration: line-through;
+  font-size: 1rem;
+}
+
+.new-price {
+  color: #ff914d; /* light orange */
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+/* === DESCRIPTION === */
+.productdisplay-right-description {
+  color: #0d0d0d; /* black text */
+  line-height: 1.6;
+  font-size: 1rem;
+  margin-bottom: 25px;
+}
+
+/* === SIZE SELECTION === */
+.productdisplay-right-size h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ff914d; /* light orange */
+  margin-bottom: 10px;
+}
+
+.sizes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sizes div {
+  border: 1px solid rgba(255, 145, 77, 0.3);
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #fff;
+  color: #0d0d0d;
+  transition: all 0.3s ease;
+}
+
+.sizes div:hover {
+  background: #ff914d;
+  color: #fff;
+  border-color: #ff914d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 145, 77, 0.3);
+}
+
+/* === ADD TO CART BUTTON === */
+.add-to-cart {
+  background: linear-gradient(90deg, #ff914d, #ff7a2d);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  width: 100%;
+  margin-top: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 18px rgba(255, 145, 77, 0.25);
+  letter-spacing: 0.5px;
+}
+
+.add-to-cart:hover {
+  background: linear-gradient(90deg, #ff7a2d, #ff914d);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(255, 145, 77, 0.35);
+}
+
+.add-to-cart:active {
+  transform: scale(0.97);
+}
+
+/* === META INFO === */
+.productdisplay-meta {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.productdisplay-meta span {
+  font-weight: 600;
+  color: #ff914d;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 1024px) {
+  .productdisplay {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .productdisplay-left {
+    flex-direction: column;
+  }
+
+  .productdisplay-main-img {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .productdisplay-right {
+    width: 100%;
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 600px) {
+  .productdisplay {
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .productdisplay-right {
+    padding: 25px;
+  }
+
+  .productdisplay-right h1 {
+    font-size: 1.5rem;
+  }
+
+  .add-to-cart {
+    font-size: 0.95rem;
+  }
+}

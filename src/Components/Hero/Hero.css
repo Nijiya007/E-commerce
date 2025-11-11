@@ -1,0 +1,193 @@
+/* ---------------- HERO SECTION ---------------- */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(180deg, #ffe6cc 0%, #ffffff 100%); /* soft orange to white gradient */
+  padding: 0 120px;
+  box-sizing: border-box;
+  overflow: hidden;
+  color: #0d0d0d; /* black text */
+}
+
+/* ---------------- LEFT SIDE ---------------- */
+.hero-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 25px;
+  line-height: 1.1;
+  max-width: 600px;
+}
+
+.hero-left h2 {
+  color: #ff914d; /* light orange accent */
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero-left p {
+  color: #0d0d0d; /* black text */
+  font-size: 90px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.05;
+  text-transform: capitalize;
+}
+
+/* ---------------- HAND ICON ---------------- */
+.hero-hand-icon {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero-hand-icon img {
+  width: 85px;
+  height: auto;
+  filter: brightness(0) saturate(100%) invert(52%) sepia(93%) saturate(465%) hue-rotate(345deg) brightness(104%) contrast(97%);
+  /* converts image to light orange */
+}
+
+/* ---------------- BUTTON ---------------- */
+.hero-latest-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 280px;
+  height: 65px;
+  border-radius: 75px;
+  margin-top: 40px;
+  background: #ff914d; /* orange button */
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border: none;
+  box-shadow: 0 4px 15px rgba(255, 145, 77, 0.4);
+}
+
+.hero-latest-btn:hover {
+  background: #ffa866;
+  transform: translateY(-3px);
+}
+
+.hero-latest-btn img {
+  width: 25px;
+  filter: brightness(0) invert(1);
+}
+
+/* ---------------- RIGHT IMAGE ---------------- */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.hero-right img {
+  width: 500px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0px 0px 12px rgba(255, 145, 77, 0.4));
+}
+
+/* ---------------- RESPONSIVE STYLES ---------------- */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 0 60px;
+    height: 80vh;
+  }
+
+  .hero-left p {
+    font-size: 70px;
+  }
+
+  .hero-latest-btn {
+    width: 240px;
+    height: 60px;
+    font-size: 18px;
+  }
+
+  .hero-right img {
+    width: 420px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 30px;
+    height: auto;
+    gap: 40px;
+  }
+
+  .hero-left {
+    align-items: center;
+    max-width: 100%;
+  }
+
+  .hero-left h2 {
+    font-size: 22px;
+  }
+
+  .hero-left p {
+    font-size: 60px;
+    line-height: 1.1;
+  }
+
+  .hero-hand-icon img {
+    width: 60px;
+  }
+
+  .hero-latest-btn {
+    width: 220px;
+    height: 55px;
+    font-size: 17px;
+  }
+
+  .hero-right img {
+    width: 360px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero-left p {
+    font-size: 42px;
+  }
+
+  .hero-left h2 {
+    font-size: 18px;
+  }
+
+  .hero-hand-icon {
+    gap: 12px;
+  }
+
+  .hero-hand-icon img {
+    width: 45px;
+  }
+
+  .hero-latest-btn {
+    width: 190px;
+    height: 50px;
+    font-size: 15px;
+  }
+
+  .hero-right img {
+    width: 300px;
+  }
+}

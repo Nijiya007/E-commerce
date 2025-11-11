@@ -1,0 +1,120 @@
+/* ---------------- POPULAR SECTION ---------------- */
+.popular {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 80px 120px;
+  background-color: white; /* soft warm white background */
+  box-sizing: border-box;
+  color: #0d0d0d; /* black text */
+}
+
+/* ---------------- HEADING ---------------- */
+.popular h1 {
+  color: #ff914d; /* light orange accent */
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.popular hr {
+  width: 160px;
+  height: 4px;
+  border-radius: 10px;
+  background: #ff914d; /* light orange underline */
+  border: none;
+  margin-top: 10px;
+}
+
+/* ---------------- PRODUCT GRID ---------------- */
+.popular-item {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+  width: 100%;
+  max-width: 1400px;
+  justify-items: center;
+  box-sizing: border-box;
+}
+
+/* ---------------- ITEM CARD STYLE ---------------- */
+.popular-item .item {
+  background: #ffffff; /* white card */
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  color: #0d0d0d; /* black text inside cards */
+}
+
+.popular-item .item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(255, 145, 77, 0.3); /* soft orange glow */
+}
+
+/* --- ITEM TEXT --- */
+.popular-item .item-name {
+  color: #0d0d0d; /* black text for product name */
+}
+
+.popular-item .item-price-new {
+  color: #ff914d; /* highlight new price in light orange */
+}
+
+.popular-item .item-price-old {
+  color: #777; /* subtle gray old price */
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 1024px) {
+  .popular {
+    padding: 60px 60px;
+  }
+
+  .popular h1 {
+    font-size: 36px;
+  }
+
+  .popular-item {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .popular {
+    padding: 50px 30px;
+  }
+
+  .popular h1 {
+    font-size: 30px;
+  }
+
+  .popular-item {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .popular {
+    padding: 40px 20px;
+    gap: 10px;
+  }
+
+  .popular h1 {
+    font-size: 26px;
+  }
+
+  .popular-item {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .popular hr {
+    width: 120px;
+    height: 3px;
+  }
+}

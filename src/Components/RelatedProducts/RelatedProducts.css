@@ -1,0 +1,164 @@
+.relatedproducts {
+  width: 90%;
+  max-width: 1300px;
+  margin: 80px auto;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: #0d0d0d; /* Black text */
+  background: #ffffff; /* White background */
+  border-radius: 24px;
+  padding: 60px 5%;
+  box-shadow: 0 6px 18px rgba(255, 145, 77, 0.1); /* Light orange shadow */
+}
+
+/* Title */
+.relatedproducts h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ff914d; /* Light orange */
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+/* Light Orange underline */
+.relatedproducts hr {
+  width: 100px;
+  height: 3px;
+  border: none;
+  border-radius: 2px;
+  margin: 0 auto 40px;
+  background: linear-gradient(90deg, #ff914d, #ff7a2d);
+}
+
+/* Product Grid */
+.relatedproducts-item {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  justify-items: center;
+  align-items: stretch;
+}
+
+/* Product Card */
+.item {
+  background: #ffffff; /* White card */
+  border: 1px solid rgba(255, 145, 77, 0.3); /* Light orange border */
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(255, 145, 77, 0.15); /* Subtle orange glow */
+  transition: all 0.3s ease;
+  padding: 18px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 250px;
+  color: #0d0d0d; /* Black text */
+}
+
+.item:hover {
+  transform: translateY(-6px);
+  border-color: #ff914d;
+  box-shadow: 0 8px 25px rgba(255, 145, 77, 0.3);
+}
+
+/* Product Image */
+.item img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.item:hover img {
+  transform: scale(1.05);
+  filter: brightness(1.05);
+}
+
+/* Product Name */
+.item p {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #0d0d0d; /* Black text */
+}
+
+/* Price Layout */
+.item-prices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-price-new {
+  color: #ff914d; /* Light orange */
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.item-price-old {
+  color: #777;
+  text-decoration: line-through;
+  font-size: 0.9rem;
+}
+
+/* 🌐 Responsive Design */
+@media (max-width: 992px) {
+  .relatedproducts {
+    width: 95%;
+    margin: 60px auto;
+    padding: 50px 5%;
+  }
+
+  .relatedproducts h1 {
+    font-size: 1.8rem;
+  }
+
+  .relatedproducts hr {
+    width: 80px;
+    height: 3px;
+  }
+}
+
+@media (max-width: 768px) {
+  .relatedproducts-item {
+    gap: 22px;
+  }
+
+  .item {
+    max-width: 220px;
+    padding: 15px;
+  }
+
+  .relatedproducts h1 {
+    font-size: 1.6rem;
+  }
+
+  .relatedproducts hr {
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .relatedproducts {
+    margin: 40px auto;
+    padding: 40px 5%;
+  }
+
+  .relatedproducts h1 {
+    font-size: 1.4rem;
+  }
+
+  .relatedproducts hr {
+    width: 60px;
+    height: 3px;
+  }
+
+  .item {
+    max-width: 100%;
+  }
+
+  .item p {
+    font-size: 0.9rem;
+  }
+}

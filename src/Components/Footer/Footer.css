@@ -1,0 +1,163 @@
+/* ---------------- FOOTER MAIN ---------------- */
+.footer {
+  width: 100%;
+  background: linear-gradient(180deg, #ffffff, #ffe1cc); /* white to soft orange gradient */
+  padding: 60px 0 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  color: #0d0d0d; /* black text */
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+  /* border-top: 1px solid rgba(255, 145, 77, 0.3); */
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ---------------- LOGO ---------------- */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-logo img {
+  width: 65px;
+  height: 65px;
+  filter: brightness(1);
+}
+
+.footer-logo p {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ff914d; /* light orange text */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ---------------- LINKS ---------------- */
+.footer-links {
+  display: flex;
+  gap: 45px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-weight: 500;
+  font-size: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-links li {
+  cursor: pointer;
+  color: #111; /* black text */
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.footer-links li:hover {
+  color: #ff914d; /* orange hover effect */
+}
+
+/* ---------------- SOCIAL ICONS ---------------- */
+.footer-social-icon {
+  display: flex;
+  gap: 22px;
+}
+
+.footer-icons-container {
+  width: 45px;
+  height: 45px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 145, 77, 0.5);
+  box-shadow: 0 0 10px rgba(255, 145, 77, 0.15);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.footer-icons-container:hover {
+  transform: translateY(-3px);
+  background: #ff914d;
+  box-shadow: 0 0 20px rgba(255, 145, 77, 0.5);
+}
+
+.footer-icons-container img {
+  width: 22px;
+  height: 22px;
+  filter: brightness(0);
+  transition: 0.3s ease;
+}
+
+.footer-icons-container:hover img {
+  filter: brightness(0) invert(1); /* white icon when orange */
+}
+
+/* ---------------- COPYRIGHT ---------------- */
+.footer-copyright {
+  width: 100%;
+  text-align: center;
+  font-size: 14px;
+  color: #333; /* dark gray for readability */
+}
+
+.footer-copyright hr {
+  width: 80%;
+  border: none;
+  border-top: 1px solid rgba(255, 145, 77, 0.4);
+  margin-bottom: 12px;
+}
+
+/* ---------------- RESPONSIVENESS ---------------- */
+@media (max-width: 900px) {
+  .footer {
+    padding: 50px 0 25px;
+    gap: 30px;
+  }
+
+  .footer-logo p {
+    font-size: 22px;
+  }
+
+  .footer-links {
+    gap: 30px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 40px 0 20px;
+    gap: 25px;
+  }
+
+  .footer-logo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-icons-container {
+    width: 42px;
+    height: 42px;
+  }
+
+  .footer-icons-container img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .footer-logo p {
+    font-size: 20px;
+  }
+
+  .footer-copyright p {
+    font-size: 12px;
+  }
+}
